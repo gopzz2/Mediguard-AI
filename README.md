@@ -676,7 +676,7 @@ npm run dev
 
 The backend runs on:
 
-http://localhost:5000
+https://mediguard-ai-dp8p.onrender.com
 
 Start Frontend
 
