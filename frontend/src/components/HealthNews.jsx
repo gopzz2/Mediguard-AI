@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-const BACKEND = "https://mediguard-ai-dp8p.onrender.com";
+const BACKEND = "http://localhost:5000";
 
 const CATEGORIES = [
   { id: "all",      label: "All News",        icon: "📰" },

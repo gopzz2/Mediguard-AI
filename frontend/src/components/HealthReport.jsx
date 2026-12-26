@@ -1,5 +1,5 @@
 import { useState } from "react";
-const BACKEND = "https://mediguard-ai-dp8p.onrender.com";
+const BACKEND = "http://localhost:5000";
 
 const riskColor = {
   Low:      "var(--accent2)",

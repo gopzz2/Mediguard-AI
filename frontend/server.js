@@ -9,7 +9,8 @@ app.use(express.json({ limit: "20mb" }));
 
 const GROQ_API_KEY = process.env.GROQ_API_KEY;
 const GROQ_URL = "https://api.groq.com/openai/v1/chat/completions";
-const MODEL = "llama-3.3-70b-versatile";
+// const MODEL = "llama-3.3-70b-versatile";
+const MODEL = "openai/gpt-oss-120b";
 
 async function callGroq(systemPrompt, userMessage) {
   const start = Date.now();
